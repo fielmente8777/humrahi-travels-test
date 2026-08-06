@@ -339,6 +339,34 @@ footer a:hover{color:var(--orange)}
   html{scroll-behavior:auto}
 }
 :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+
+/**Floating button**/
+.floating-contact{
+    position:fixed;
+    left:20px;
+    bottom:20px;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    z-index:99999;
+}
+
+.whatsapp-btn,
+.call-btn{
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+}
+
+
+.whatsapp-btn img{
+    width:34px;
+    height:34px;
+}
 </style>
 </head>
 <body>
@@ -794,6 +822,7 @@ footer a:hover{color:var(--orange)}
         <li><a href="#enquire">Contact</a></li><li><a href="#top">Cancellation policy</a></li>
         <li><a href="#top">Terms &amp; privacy</a></li></ul></div>
       <div><h5>Reach us</h5><ul>
+          <li><h4>Rajat Kapoor</h4></li>
         <li><a href="tel:+919760206009">+91 97602 06009</a></li><li><a href="https://wa.me/919690014444">+91 96900 14444</a> · WhatsApp</li><li><a href="mailto:yatra@humrahitravels.in">yatra@humrahitravels.in</a></li><li>9 am – 8 pm, all days</li>
         <li class="deva" style="color:var(--orange);margin-top:14px">जय श्री राम · जय माता दी</li></ul></div>
     </div>
@@ -881,5 +910,20 @@ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.tar
   {threshold:.1,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%6)*55+'ms';io.observe(el);});
 </script>
+<div class="floating-contact">
+    <a
+        href="tel:+919760206009" 
+        class="call-btn"
+    >
+        📞
+    </a>
+    <a
+        href="https://wa.me/919690014444" 
+        target="_blank"
+        class="whatsapp-btn"
+    >
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+    </a>
+    
 </body>
 </html>
