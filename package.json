@@ -1,0 +1,1 @@
+{ "name": "humrahi-travels", "private": true, "version": "2.0.0", "scripts": { "build": "node scripts/build.mjs", "preview": "PREVIEW=1 node scripts/build.mjs" }, "engines": { "node": ">=20" } }

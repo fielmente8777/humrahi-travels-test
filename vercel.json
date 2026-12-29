@@ -1,0 +1,29 @@
+{
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist",
+  "installCommand": "true",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/humrahi-travels", "destination": "/", "permanent": true },
+    { "source": "/getaways", "destination": "/tours#getaway", "permanent": true },
+    { "source": "/stay-arkaya-mukteshwar", "destination": "/stays/arkaya-mukteshwar", "permanent": true },
+    { "source": "/stay-ebc-mussoorie", "destination": "/stays/everest-base-camp-mussoorie", "permanent": true },
+    { "source": "/stay-mharo-khet", "destination": "/stays/mharo-khet-jodhpur", "permanent": true },
+    { "source": "/stay-naad-wellness", "destination": "/stays/naad-wellness", "permanent": true },
+    { "source": "/stay-naturoville", "destination": "/stays/naturoville-wellness-resort", "permanent": true },
+    { "source": "/stay-one-off-hotels", "destination": "/stays/one-off-hotels", "permanent": true },
+    { "source": "/stay-arkaya-mukteshwar.html", "destination": "/stays/arkaya-mukteshwar", "permanent": true },
+    { "source": "/stay-ebc-mussoorie.html", "destination": "/stays/everest-base-camp-mussoorie", "permanent": true },
+    { "source": "/stay-mharo-khet.html", "destination": "/stays/mharo-khet-jodhpur", "permanent": true },
+    { "source": "/stay-naad-wellness.html", "destination": "/stays/naad-wellness", "permanent": true },
+    { "source": "/stay-naturoville.html", "destination": "/stays/naturoville-wellness-resort", "permanent": true },
+    { "source": "/stay-one-off-hotels.html", "destination": "/stays/one-off-hotels", "permanent": true },
+    { "source": "/humrahi-travels.html", "destination": "/", "permanent": true },
+    { "source": "/getaways.html", "destination": "/tours#getaway", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/(img|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
+  ]
+}
