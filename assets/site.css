@@ -37,9 +37,9 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit}
 .menu{display:none}.top .btn{min-height:44px;padding:8px 18px;white-space:nowrap}
 @media(max-width:940px){.menu{display:inline-flex;margin-left:auto;background:none;border:2px solid var(--ink);border-radius:6px;min-height:44px;padding:0 16px;font:700 16px var(--b);color:var(--ink);align-items:center;cursor:pointer}.top nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--pad) 18px;flex-direction:column;gap:0}.top nav.on{display:flex}.top nav a{padding:12px 0;font-size:19px}.top .cta{display:none}}
 /* hero */
-.hero{position:relative;background:linear-gradient(98deg,rgba(255,176,92,.92) 0%,rgba(255,163,82,.72) 34%,rgba(255,150,70,0) 62%),url(img/hero.webp) center bottom/cover #f58a34;padding:clamp(48px,8vw,104px) var(--pad) 0;min-height:min(780px,88vh);display:flex;flex-direction:column}
+.hero{position:relative;background:linear-gradient(98deg,rgba(255,176,92,.92) 0%,rgba(255,163,82,.72) 34%,rgba(255,150,70,0) 62%),url(img/hero.webp) center 45%/cover #f58a34;padding:clamp(48px,8vw,104px) var(--pad) 0;min-height:min(780px,88vh);display:flex;flex-direction:column}
 .hero .wrap{width:100%}.hero h1{max-width:13ch;font-size:clamp(42px,7.2vw,88px);line-height:1}.hero p{font-size:clamp(18px,1.7vw,21px);max-width:44ch;margin:20px 0 0;font-weight:500}
-.finder{margin-top:auto!important;transform:translateY(38px);background:#fff;border-radius:8px;padding:18px;display:grid;grid-template-columns:1fr 1.3fr auto;gap:14px;align-items:end;box-shadow:0 14px 40px rgba(38,19,10,.22);max-width:860px!important;margin-left:0!important}
+.finder{margin-top:auto!important;transform:translateY(38px);background:#fff;border-radius:8px;padding:18px;display:grid;grid-template-columns:1fr 1.3fr auto;gap:14px;align-items:end;box-shadow:0 14px 40px rgba(38,19,10,.22);max-width:860px!important;margin-left:max(0px,calc((100% - 1240px)/2))!important}
 .hero .copy{padding-bottom:120px}
 @media(max-width:700px){.hero{background-image:linear-gradient(180deg,rgba(255,176,92,.85) 0%,rgba(255,163,82,.55) 45%,rgba(255,150,70,0) 66%),url(img/hero-m.webp);min-height:0}.finder{grid-template-columns:1fr}}
 label{display:block;font-weight:700;font-size:15px;margin-bottom:5px}
